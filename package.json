@@ -1,0 +1,13 @@
+{
+  "name": "bike-marketplace-india",
+  "version": "1.0.0",
+  "description": "A bike marketplace for India",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo 'Error: no test specified' && exit 1"
+  },
+  "keywords": ["bike", "marketplace", "India"],
+  "author": "sasikumarn732-ctrl",
+  "license": "ISC"
+}
